@@ -1,0 +1,17 @@
+{
+  "name": "nataa-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "بوت واتساب مجاني لمتجر بهارات ناطعة - رد تلقائي على الأسئلة الشائعة بسياسة ثلاثية (أخضر/أصفر/أحمر)",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "body-parser": "^1.20.2"
+  }
+}
