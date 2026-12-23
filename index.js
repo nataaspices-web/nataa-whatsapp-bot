@@ -170,6 +170,7 @@ app.get("/webhook", (req, res) => {
 // ---------------------------------------------------------------------------
 app.post("/webhook", async (req, res) => {
   res.sendStatus(200); // نرد لميتا فورًا، والمعالجة تكمل بالخلفية
+  console.log("📩 وصل webhook POST:", JSON.stringify(req.body));
 
   try {
     const entry = req.body.entry?.[0];
